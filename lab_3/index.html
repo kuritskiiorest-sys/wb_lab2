@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ілон Маск — Адаптивна сторінка</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>Ілон Маск</h1>
+        <nav>
+            <a href="#plot">Біографія</a>
+            <a href="#team">Компанії</a>
+            <a href="#photos">Фото</a>
+            <a href="#awards">Досягнення</a>
+            <a href="#contacts">Контакти</a>
+
+            <!-- Додано — перехід на contact.html -->
+            <a href="contact.html">Форми</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Біографія -->
+        <section id="plot">
+            <h2>Біографія</h2>
+            <p>
+                Мене звати <b>Ілон Маск</b>. Я підприємець, інженер та винахідник. 
+                Засновник компаній <i>SpaceX</i>, <u>Tesla</u> та інших.  
+                <br>Моя мета — зробити людство багатопланетним видом та розвивати
+                інноваційні технології у сфері енергетики та транспорту.
+            </p>
+
+            <blockquote>
+                "Коли щось достатньо важливе, ти робиш це, навіть якщо шанси не на твою користь." 
+                <cite>— Ілон Маск</cite>
+            </blockquote>
+        </section>
+
+        <!-- Компанії -->
+        <section id="team">
+            <h2>Компанії та проєкти</h2>
+
+            <ol>
+                <li>
+                    <h3>SpaceX</h3>
+                    <ul>
+                        <li>Ракети Falcon і Starship</li>
+                        <li>Колонізація Марса</li>
+                        <li>Проєкт Starlink</li>
+                    </ul>
+                </li>
+
+                <li>
+                    <h3>Tesla</h3>
+                    <ul>
+                        <li>Електромобілі</li>
+                        <li>Сонячні батареї</li>
+                        <li>Автопілот</li>
+                    </ul>
+                </li>
+            </ol>
+        </section>
+
+        <!-- Фото -->
+        <section id="photos">
+            <h2>Фото</h2>
+
+            <article class="gallery">
+                <figure>
+                    <img src="images/147853-1.jpg" alt="Ілон Маск">
+                    <figcaption>Ілон Маск на конференції</figcaption>
+                </figure>
+
+                <figure>
+                    <img src="images/R.png" alt="Tesla">
+                    <figcaption>
+                        <a href="https://www.tesla.com" target="_blank">Tesla — офіційний сайт</a>
+                    </figcaption>
+                </figure>
+
+                <figure>
+                    <img src="images/SpaceX-Symbol.jpg" alt="SpaceX">
+                    <figcaption>SpaceX — шлях у космос</figcaption>
+                </figure>
+            </article>
+        </section>
+
+        <!-- Досягнення -->
+        <section id="awards">
+            <h2>Досягнення</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Подія</th>
+                        <th>Досягнення</th>
+                        <th>Рік</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>Запуск Falcon 1</td>
+                        <td>Перша приватна ракета на орбіті</td>
+                        <td>2008</td>
+                    </tr>
+
+                    <tr>
+                        <td>Tesla Model S</td>
+                        <td>Авто року</td>
+                        <td>2013</td>
+                    </tr>
+
+                    <tr>
+                        <td>Starlink</td>
+                        <td>Глобальний супутниковий інтернет</td>
+                        <td>2020</td>
+                    </tr>
+                </tbody>
+
+                <tfoot>
+                    <tr>
+                        <th colspan="2">Ключові досягнення</th>
+                        <th>3</th>
+                    </tr>
+                </tfoot>
+            </table>
+        </section>
+
+        <!-- Форма зворотного зв’язку -->
+        <section id="feedback" class="form-block feedback">
+            <h2>Зворотний зв’язок</h2>
+
+            <form>  
+                <label>Ім'я:</label>
+                <input type="text" required>
+
+                <label>Ел. пошта:</label>
+                <input type="email" required>
+
+                <label>Тип повідомлення:</label>
+                <select>
+                    <option>Загальне</option>
+                    <option>Підтримка</option>
+                    <option>Скарга</option>
+                </select>
+
+                <label>Повідомлення:</label>
+                <textarea rows="5" required></textarea>
+
+                <button type="submit">Відправити</button>
+            </form>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer id="contacts">
+        <p><b>Контакти:</b></p>
+        <p>Twitter: <a href="#">@elonmusk</a></p>
+        <p>Email: <a href="mailto:info@spacex.com">info@spacex.com</a></p>
+        <p>© Ілон Маск</p>
+    </footer>
+
+</body>
+</html>

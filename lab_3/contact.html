@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Контактні форми</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+<!-- ==== HEADER (ОДИНАКОВИЙ З index.html) ==== -->
+<header>
+    <h1>Ілон Маск</h1>
+    <nav>
+        <a href="index.html#plot">Біографія</a>
+        <a href="index.html#team">Компанії</a>
+        <a href="index.html#photos">Фото</a>
+        <a href="index.html#awards">Досягнення</a>
+        <a href="#feedback">Контакти</a>
+        <a href="index.html">На головну</a>
+    </nav>
+</header>
+
+<main>
+
+    <!-- Текст + зображення -->
+    <section>
+        <h2>Обтікання текстом</h2>
+        <p>
+            <img src="images/147853-1.jpg" alt="Example" class="float-left">
+            Це приклад тексту, який обтікає зображення.  
+            Ви можете додавати будь-який текст — він буде красиво огинати картинку.  
+            Ілон Маск — відомий інженер, підприємець і засновник SpaceX та Tesla.
+            Його ідеї змінюють транспорт, енергетику та космічну індустрію.
+        </p>
+    </section>
+
+    <!-- Стек зображень -->
+    <section>
+        <h2>Стек зображень</h2>
+        <div class="image-stack">
+            <img src="images/147853-1.jpg" alt="">
+            <img src="images/R.png" alt="">
+            <img src="images/SpaceX-Symbol.jpg" alt="">
+        </div>
+    </section>
+
+    <!-- Форма реєстрації (Grid + адаптивність) -->
+    <section id="registration" class="form-block registration">
+        <h2>Форма реєстрації</h2>
+
+        <form>
+            <div class="form-grid">
+                <div>
+                    <label>Ім’я:</label>
+                    <input type="text" required>
+
+                    <label>Прізвище:</label>
+                    <input type="text" required>
+
+                    <label>Стать:</label>
+                    <div>
+                        <input type="radio" name="gender"> Чоловіча
+                        <input type="radio" name="gender"> Жіноча
+                    </div>
+
+                    <label>Вік:</label>
+                    <input type="number" min="1" max="120">
+
+                    <label>Дата народження:</label>
+                    <input type="date">
+                </div>
+
+                <div>
+                    <label>Країна:</label>
+                    <select>
+                        <option value="">Оберіть країну</option>
+                        <option>Україна</option>
+                        <option>Польща</option>
+                        <option>Німеччина</option>
+                    </select>
+
+                    <label>Телефон:</label>
+                    <input type="tel" placeholder="+38(0XX)XXX-XX-XX">
+
+                    <label>Соцмережа:</label>
+                    <input type="url" placeholder="Посилання">
+
+                    <label>Email:</label>
+                    <input type="email" required>
+
+                    <label>Пароль:</label>
+                    <input type="password" required>
+                </div>
+            </div>
+
+            <label>
+                <input type="checkbox" required>
+                Погоджуюсь з умовами
+            </label>
+
+            <div class="buttons">
+                <button type="submit">Зареєструватися</button>
+                <button type="reset">Скасувати</button>
+            </div>
+        </form>
+    </section>
+
+    <!-- Форма входу -->
+    <section id="login" class="form-block">
+        <h2>Форма входу</h2>
+
+        <form>
+            <label>Логін:</label>
+            <input type="text" required>
+
+            <label>Пароль:</label>
+            <input type="password" required>
+
+            <button type="submit">Увійти</button>
+        </form>
+    </section>
+
+    <!-- Зворотний зв’язок -->
+    <section id="feedback" class="form-block feedback">
+        <h2>Зворотний зв’язок</h2>
+
+        <form>
+            <label>Ім’я:</label>
+            <input type="text" required>
+
+            <label>Email:</label>
+            <input type="email" required>
+
+            <label>Тип повідомлення:</label>
+            <select>
+                <option>Загальне</option>
+                <option>Підтримка</option>
+                <option>Скарга</option>
+            </select>
+
+            <label>Повідомлення:</label>
+            <textarea rows="5" required></textarea>
+
+            <button type="submit">Відправити</button>
+        </form>
+    </section>
+
+</main>
+
+<!-- FOOTER — ТАКИЙ Ж САМИЙ -->
+<footer class="social">
+    <p>Соцмережі:</p>
+
+    <div class="icons">
+        <a href="https://twitter.com/elonmusk" target="_blank">Twitter</a>
+        <a href="mailto:info@spacex.com">Email</a>
+        <a href="https://www.linkedin.com/in/elonmusk" target="_blank">LinkedIn</a>
+        <a href="index.html">На головну</a>
+    </div>
+
+    <p><small>© Ілон Маск</small></p>
+</footer>
+
+</body>
+</html>

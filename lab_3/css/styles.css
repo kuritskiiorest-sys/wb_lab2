@@ -1,0 +1,283 @@
+/* Г Л О Б А Л Ь Н І   С Т И Л І */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f7fa;
+  color: #222;
+  line-height: 1.6;
+  padding-top: 120px; /* резерв для fixed header */
+}
+
+h2 {
+  margin: 20px 0 10px;
+  color: #4a90e2;
+}
+
+main {
+  max-width: 1000px;
+  margin: 20px auto;
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px #0001;
+}
+
+/*  H E A D E R   (Flexbox) */
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: #4a90e2;
+  padding: 20px;
+  z-index: 999;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+header h1 {
+  color: white;
+  font-size: 26px;
+  letter-spacing: 1px;
+}
+
+nav {
+  margin-top: 12px;
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+nav a {
+  color: white;
+  font-weight: bold;
+  text-decoration: none;
+  padding: 8px 12px;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  background: #357ab8;
+}
+
+/*  Г А Л Е Р Е Я   (Grid) */
+.gallery {
+  margin-top: 20px;
+  display: grid;
+  gap: 20px;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.gallery img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px #0002;
+}
+
+figure {
+  text-align: center;
+}
+
+figcaption {
+  margin-top: 5px;
+  font-size: 14px;
+}
+
+/* О Б Т І К А Н Н Я   К А Р Т И Н К И */
+.float-left {
+  float: left;
+  width: 150px;
+  margin: 0 15px 10px 0;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px #0003;
+}
+
+/* С Т Е К   З О Б Р А Ж Е Н Ь */
+.image-stack {
+  position: relative;
+  height: 180px;
+  width: 280px;
+  margin-top: 20px;
+}
+
+.image-stack img {
+  position: absolute;
+  width: 160px;
+  height: 160px;
+  object-fit: cover;
+
+  border-radius: 10px;
+  box-shadow: 0 2px 6px #0005;
+}
+
+.image-stack img:nth-child(2) { left: 40px; top: 20px; }
+.image-stack img:nth-child(3) { left: 80px; top: 40px; }
+
+/*  Т А Б Л И Ц Я */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+}
+
+th, td {
+  padding: 10px;
+  border: 1px solid #ccc;
+  text-align: center;
+}
+
+th {
+  background: #4a90e2;
+  color: white;
+}
+
+/* Ф О Р М И  (Grid + Flex) */
+.form-block {
+  margin-top: 35px;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.registration {
+  background: #e7f2ff;
+}
+
+.feedback {
+  background: #fff5cc;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+label {
+  font-weight: bold;
+  display: block;
+  margin-top: 12px;
+}
+
+input, textarea, select {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border: 1px solid #bbb;
+  border-radius: 5px;
+}
+
+textarea {
+  resize: vertical;
+}
+
+button {
+  margin-top: 12px;
+  padding: 10px 14px;
+  border: none;
+  background: #4a90e2;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #357ab8;
+}
+
+/* Кнопки реєстрації */
+.buttons {
+  margin-top: 15px;
+  display: flex;
+  gap: 12px;
+}
+
+/*F O O T E R */
+footer {
+  background: #4a90e2;
+  color: white;
+  padding: 25px;
+  text-align: center;
+  margin-top: 30px;
+}
+
+footer a {
+  color: #fff;
+  text-decoration: underline;
+}
+
+/* M E D I A   Q U E R I E S */
+
+/* === MOBILE (0–480px) === */
+@media (max-width: 480px) {
+
+  nav {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  main {
+    padding: 15px;
+  }
+
+  .gallery {
+    grid-template-columns: 1fr;
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .float-left {
+    width: 100%;
+    float: none;
+    margin: 0 0 10px 0;
+  }
+
+  header h1 {
+    font-size: 22px;
+  }
+}
+
+/* TABLET (481px–768px)  */
+@media (min-width: 481px) and (max-width: 768px) {
+
+  main {
+    max-width: 90%;
+  }
+
+  .gallery {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  header h1 {
+    font-size: 25px;
+  }
+}
+
+/* LAPTOP (769–1200px) */
+@media (min-width: 769px) and (max-width: 1200px) {
+  main {
+    max-width: 900px;
+  }
+}
+
+/* LARGE DESKTOP (1201px+)  */
+@media (min-width: 1201px) {
+  main {
+    max-width: 1100px;
+  }
+}
